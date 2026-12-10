@@ -1,6 +1,6 @@
 # Sistema de gestión de mascotas
 
-**Estudiante:** ESCRIBA AQUÍ SU NOMBRE COMPLETO
+**Estudiante:** JERSON PAUL GONZAGA VIRACUCHA
 
 **Universidad:** Universidad Estatal Amazónica
 
